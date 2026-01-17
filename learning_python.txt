@@ -1,0 +1,5 @@
+In Python you can perform arithmetic with operators like +, -, *, and /.
+In Python you can store collections of data in lists and dictionaries.
+In Python you can define your own functions to organize reusable code.
+In Python you can take input from the user using input().
+In Python you can use loops to iterate over items in a collection.
