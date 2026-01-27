@@ -1,3 +1,5 @@
+import os
+
 names = []
 
 while True:
@@ -6,6 +8,11 @@ while True:
         break
     names.append(name)
 
-with open("guest_book.txt", "w") as file:
+script_dir = os.path.dirname(__file__)
+file_path = os.path.join(script_dir, "guest_book.txt")
+
+with open(file_path, "w") as file:
     for name in names:
         file.write(name + "\n")
+
+print(f"\nAll names saved to {file_path}")
